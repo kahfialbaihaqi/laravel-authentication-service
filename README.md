@@ -140,7 +140,7 @@ GET /api/oauth/google/callback
 ## Setup
 
 ```bash
-git clone https://github.com/USERNAME/laravel-authentication-service.git
+git clone https://github.com/kahfialbaihaqi/laravel-authentication-service.git
 cd laravel-authentication-service
 composer install
 cp .env.example .env
